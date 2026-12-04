@@ -1,0 +1,55 @@
+INSERT INTO Customer VALUES
+(1,'Rahul','9876500001','Pune'),
+(2,'Amit','9876500002','Mumbai'),
+(3,'Priya','9876500003','Nashik'),
+(4,'Sneha','9876500004','Pune'),
+(5,'Rohan','9876500005','Delhi');
+
+INSERT INTO Restaurant VALUES
+(1,'Food Palace','Pune'),
+(2,'Pizza House','Mumbai'),
+(3,'Spice Hub','Nashik'),
+(4,'Burger Point','Pune'),
+(5,'Cafe Delight','Delhi');
+
+INSERT INTO Food VALUES
+(1,1,'Veg Thali',150,'Indian',1),
+(2,2,'Pizza',250,'Italian',1),
+(3,3,'Biryani',200,'Indian',1),
+(4,4,'Burger',100,'Fast Food',1),
+(5,5,'Sandwich',80,'Snacks',1);
+
+INSERT INTO Food_Order VALUES
+(1,1,1,'2026-11-01',150),
+(2,2,2,'2026-11-02',250),
+(3,3,3,'2026-11-03',200),
+(4,4,4,'2026-11-04',100),
+(5,5,5,'2026-11-05',80);
+
+INSERT INTO Order_Item VALUES
+(1,1,1,1),
+(2,2,2,1),
+(3,3,3,1),
+(4,4,4,1),
+(5,5,5,1);
+
+INSERT INTO Delivery_Partner VALUES
+(1,'Raj','9876510001'),
+(2,'Aman','9876510002'),
+(3,'Vijay','9876510003'),
+(4,'Karan','9876510004'),
+(5,'Ravi','9876510005');
+
+INSERT INTO Delivery VALUES
+(1,1,1,'Completed'),
+(2,2,2,'Completed'),
+(3,3,3,'Pending'),
+(4,4,4,'Completed'),
+(5,5,5,'Completed');
+
+INSERT INTO Payment VALUES
+(1,1,150,'UPI'),
+(2,2,250,'Card'),
+(3,3,200,'Cash'),
+(4,4,100,'UPI'),
+(5,5,80,'Card');

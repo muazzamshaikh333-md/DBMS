@@ -1,0 +1,48 @@
+INSERT INTO Candidate VALUES
+(1,'Rahul','rahul@gmail.com','9876500001','Java'),
+(2,'Amit','amit@gmail.com','9876500002','Python'),
+(3,'Priya','priya@gmail.com','9876500003','React'),
+(4,'Sneha','sneha@gmail.com','9876500004','SQL'),
+(5,'Rohan','rohan@gmail.com','9876500005','C++');
+
+INSERT INTO Company VALUES
+(1,'Google','google@gmail.com','Pune'),
+(2,'Microsoft','microsoft@gmail.com','Mumbai'),
+(3,'Infosys','infosys@gmail.com','Pune'),
+(4,'TCS','tcs@gmail.com','Nashik'),
+(5,'Wipro','wipro@gmail.com','Delhi');
+
+INSERT INTO Job_Category VALUES
+(1,'Software Development'),
+(2,'Data Science'),
+(3,'Web Development'),
+(4,'Database'),
+(5,'Testing');
+
+INSERT INTO Job VALUES
+(1,1,1,'Software Developer',800000),
+(2,2,2,'Data Analyst',700000),
+(3,3,3,'Frontend Developer',600000),
+(4,4,4,'Database Developer',500000),
+(5,5,5,'Software Tester',450000);
+
+INSERT INTO Application VALUES
+(1,1,1,'2026-11-01','Selected'),
+(2,2,2,'2026-11-02','Applied'),
+(3,3,3,'2026-11-03','Shortlisted'),
+(4,4,4,'2026-11-04','Rejected'),
+(5,5,5,'2026-11-05','Applied');
+
+INSERT INTO Resume VALUES
+(1,1,'rahul_resume.pdf'),
+(2,2,'amit_resume.pdf'),
+(3,3,'priya_resume.pdf'),
+(4,4,'sneha_resume.pdf'),
+(5,5,'rohan_resume.pdf');
+
+INSERT INTO Interview VALUES
+(1,1,'2026-11-10','Selected'),
+(2,2,'2026-11-11','Pending'),
+(3,3,'2026-11-12','Shortlisted'),
+(4,4,'2026-11-13','Rejected'),
+(5,5,'2026-11-14','Pending');

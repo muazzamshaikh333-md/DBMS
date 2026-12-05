@@ -1,0 +1,57 @@
+CREATE DATABASE JobPortalDB;
+USE JobPortalDB;
+
+CREATE TABLE Candidate (
+    candidate_id INT PRIMARY KEY,
+    name VARCHAR(50),
+    email VARCHAR(100),
+    phone VARCHAR(15),
+    skills VARCHAR(200)
+);
+
+CREATE TABLE Company (
+    company_id INT PRIMARY KEY,
+    company_name VARCHAR(100),
+    email VARCHAR(100),
+    location VARCHAR(100)
+);
+
+CREATE TABLE Job_Category (
+    category_id INT PRIMARY KEY,
+    category_name VARCHAR(50)
+);
+
+CREATE TABLE Job (
+    job_id INT PRIMARY KEY,
+    company_id INT,
+    category_id INT,
+    title VARCHAR(100),
+    salary DECIMAL(12,2),
+    FOREIGN KEY (company_id) REFERENCES Company(company_id),
+    FOREIGN KEY (category_id) REFERENCES Job_Category(category_id)
+);
+
+CREATE TABLE Application (
+    application_id INT PRIMARY KEY,
+    candidate_id INT,
+    job_id INT,
+    application_date DATE,
+    status VARCHAR(30),
+    FOREIGN KEY (candidate_id) REFERENCES Candidate(candidate_id),
+    FOREIGN KEY (job_id) REFERENCES Job(job_id)
+);
+
+CREATE TABLE Resume (
+    resume_id INT PRIMARY KEY,
+    candidate_id INT,
+    resume_link VARCHAR(255),
+    FOREIGN KEY (candidate_id) REFERENCES Candidate(candidate_id)
+);
+
+CREATE TABLE Interview (
+    interview_id INT PRIMARY KEY,
+    application_id INT,
+    interview_date DATE,
+    result VARCHAR(30),
+    FOREIGN KEY (application_id) REFERENCES Application(application_id)
+);
